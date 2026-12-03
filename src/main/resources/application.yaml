@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: DAWI_T2_RODRIGUEZ_KEVIN
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/dawi_t2_rodriguez_kevin
+    username: myuser
+    password: secret
